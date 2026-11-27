@@ -229,3 +229,37 @@ Métodos para cadenas:
 # from *nombre_modulo* import *
 - importar todas las funciones de un módulo con el operador asterisco (*)
 
+# class
+- Crear un objeto: 'class Car:'
+- Por convención los nombres con inicial mayúscula
+- No hay paréntesis en la definición de la clase
+
+# clase vs instancia
+- la clase es el plano o diseño(atributos y métodos)
+- la instancia es el objeto real en memoria con sus propios datos
+- Instanciar una clase significa crear un objeto concreto a partir del molde o plantilla que define esa clase
+- my_car = Car('Audi', 'A4')
+
+# método __init__()
+- Una función que forma parte de una clase es un metodo
+- __init__() es un método especial que Python ejecutará automáticamente siempre que creamos una nueva instancia 
+
+# parámetro self
+- Es necesario en la definición del método y debe ir antes que los otros
+- def __init__(self, name, age):
+- Cualquier variable prefijada con self estará disponible para todos los métodos de la clase
+- La línea self.name recoge el valor asociado con el parámetro name
+
+# my_car.marca
+- acceder a los atributos de una instancia
+
+# my_car.read_odometer()
+- Llamar a un método, damos el nombre de la instancia y el método al que queremos llamar separados por un punto
+
+# modificar el valor de un atributo
+- my_car.odometer_reading = 23
+
+# Modificar el valor de un atributo a travéz de un métod
+-    def update_odometer(self, mileage):
+-        self.odometer_reading = mileage 
+- my_new_car.update_odometer(23)
